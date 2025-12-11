@@ -1,0 +1,14 @@
+# 1. Sort words by last letter using lambda
+words = ["apple", "banana", "grape", "kiwi"]
+sorted_words = sorted(words, key=lambda x: x[-1])
+print("Sorted by last letter:", sorted_words)
+
+# 2. Filter even numbers using lambda
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+evens = list(filter(lambda n: n % 2 == 0, numbers))
+print("Even numbers:", evens)
+
+# 3. Square all numbers using lambda + map
+nums = [2, 4, 6, 8]
+squares = list(map(lambda n: n * n, nums))
+print("Squares:", squares)
